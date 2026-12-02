@@ -1,6 +1,13 @@
-.venv/
+# Python
 __pycache__/
+*.pyc
 .pytest_cache/
+.venv/
+venv/
 
+# Secretos locales
+.env
+
+# Editores
 .vs/
-*.slnx
+.vscode/
